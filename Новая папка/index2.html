@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <script>
+        function plus() {
+            let a = Number(document.getElementById("number1").value);
+            let b = Number(document.getElementById("number2").value);
+            document.getElementById("result").innerText = a + b;
+        }
+
+        function minus() {
+            let a = Number(document.getElementById("number1").value);
+            let b = Number(document.getElementById("number2").value);
+            document.getElementById("result").innerText = a - b;
+        }
+
+        function multiply() {
+            let a = Number(document.getElementById("number1").value);
+            let b = Number(document.getElementById("number2").value);
+            document.getElementById("result").innerText = a * b;
+        }
+
+        function divide() {
+            let a = Number(document.getElementById("number1").value);
+            let b = Number(document.getElementById("number2").value);
+            document.getElementById("result").innerText = a / b;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1 id="result">0</h1>
+
+    <input type="number" id="number1" placeholder="1-сан">
+    <input type="number" id="number2" placeholder="2-сан">
+
+    <button onclick="plus()">+</button>
+    <button onclick="minus()">-</button>
+    <button onclick="multiply()">×</button>
+    <button onclick="divide()">÷</button>
+
+</body>
+
+</html>

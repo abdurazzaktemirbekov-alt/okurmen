@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+        }
+        .counteyner{
+            border: 2px solid black;
+            height: 80vh;
+            width: 300px;
+        }
+        .kyz{
+            width: 300pxpx;
+            height: 300px;
+            background-color: red;
+            opacity: 0.2;
+            
+        }
+        .sar{
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+            opacity: 0.2;
+        }
+        .jash{
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            opacity: 0.2;
+        }
+        .active{
+            opacity: 1;
+        }
+    </style>
+    <script>
+        let active = 1
+        function svetofor() {
+            active = active + 1;
+            if (active == 2) {
+                document.getElementById("kyz").
+                classList.remove("active")
+                document.getElementById("sar").
+                classList.add("active")
+            }
+            if (active == 3) {
+                document.getElementById("sar").
+                classList.remove("active")
+                document.getElementById("jash").
+                classList.add("active")
+            }
+            if (active == 4) {
+                document.getElementById("jash").
+                classList.remove("active")
+                document.getElementById("kyz").
+                classList.add("active")
+            }
+        }
+    </script>
+
+</head>
+<body>
+    <div class="counteyner">
+        <div class="kyz active" id="kyz"></div>
+        <div class="sar" id="sar"></div>
+        <div class="jash" id="jash"></div>
+    </div>
+    <button onclick="svetofor()">switch</button>
+</body>
+</html>

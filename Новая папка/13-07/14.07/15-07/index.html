@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gallery</title>
+    <style>
+        img{
+            display: block;
+            height: 80vh;
+            width: 100vw;
+            border: 1px solid black;
+            border-radius: 10px;
+        }
+        .next{
+            float: right;
+        }
+    </style>
+    <script>
+        let surottor=[
+           "https://avatars.mds.yandex.net/i?id=b37ca81b4c557aa47b47890620b36d7e6481c6be-3577741-images-thumbs&n=13",
+            "https://avatars.mds.yandex.net/i?id=461027c0a026e675d87aaca6716822e8f230da02-5677974-images-thumbs&n=13",
+           "https://avatars.mds.yandex.net/i?id=193c1c6baeba03355bf3cb4c280bdca954512c8e-4949521-images-thumbs&n=13",
+           
+  
+        ]
+
+        let aktiv=0
+        function next(){
+            let kaldyk=aktiv %3
+            document.getElementById
+            ("slide").src=surottor
+            [kaldyk]
+            aktiv=aktiv+1
+        }
+        function back(){
+            let kaldyk= (aktiv % 3 + 3)
+            document.getElementById("slide").src=surottor[kaldyk]
+            aktiv=aktiv-1
+        }
+
+        
+    </script>
+</head>
+<body>
+    <img alt="surot" id="slide">
+    <button class="next" onclick="next()">next imege</button>
+    <button class="back" onclick="back()">prev img</button>
+</body>
+</html>
+  <!--https://avatars.mds.yandex.net/i?id=b37ca81b4c557aa47b47890620b36d7e6481c6be-3577741-images-thumbs&n=13
+  https://avatars.mds.yandex.net/i?id=461027c0a026e675d87aaca6716822e8f230da02-5677974-images-thumbs&n=13
+  https://avatars.mds.yandex.net/i?id=193c1c6baeba03355bf3cb4c280bdca954512c8e-4949521-images-thumbs&n=13-->
